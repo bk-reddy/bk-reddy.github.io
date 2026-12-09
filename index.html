@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kancharla Bansith Reddy | Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            color: #243142;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14253d;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 0;
+        }
+
+        header p {
+            margin: 10px 0;
+        }
+
+        nav {
+            background: #203952;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 8px 12px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px 20px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #00000010;
+        }
+
+        h2 {
+            color: #14253d;
+            border-bottom: 2px solid #dce3eb;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #203952;
+        }
+
+        .project {
+            background: #f4f6f8;
+            border-left: 4px solid #203952;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            background: #e8eef5;
+            padding: 8px 16px;
+            border-radius: 5px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #203952;
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+
+        a {
+            color: #205a94;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            background: #14253d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Kancharla Bansith Reddy</h1>
+        <p>Computer Science Student</p>
+        <p>University of Maryland, Baltimore County</p>
+        <p>Software Engineering | Software Development | Operating Systems</p>
+        <p>Seeking Summer 2027 Internship Opportunities</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p>
+                I am a Computer Science student at the University
+                of Maryland, Baltimore County (UMBC), with an
+                interest in software engineering, software
+                development and operating systems.
+            </p>
+
+            <p>
+                Through my coursework, I have gained experience
+                with programming, debugging, data structures and
+                Linux. I enjoy understanding how software works
+                and applying what I learn to practical projects.
+            </p>
+
+            <p>
+                Outside of academics, I work as a Teaching Assistant
+                and Academic Peer Advocate at UMBC. I am also the
+                Founder and President of the Indian Student
+                Association.
+            </p>
+
+            <p>
+                I am currently looking for a Summer 2027 internship
+                where I can apply my technical knowledge and gain
+                industry experience.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Featured Projects</h2>
+
+            <div class="project">
+                <h3>Linux Kernel Module - Rock, Paper, Scissors</h3>
+
+                <p><strong>Course:</strong> CMSC 421 - Operating Systems</p>
+                <p><strong>Date:</strong> December 2026</p>
+                <p><strong>Technologies:</strong> C, Linux, Make, QEMU</p>
+
+                <p>
+                    Developed a Linux kernel module that allows users
+                    to play rock, paper, scissors through a character
+                    device.
+                </p>
+
+                <p>
+                    <strong>My Role:</strong> Implemented the game
+                    logic, handled user input and tested valid and
+                    invalid commands.
+                </p>
+
+                <p>
+                    <strong>Design:</strong> User input enters through
+                    the device interface, the kernel module processes
+                    the move, and the game result is returned to the user.
+                </p>
+            </div>
+
+            <div class="project">
+                <h3>Hospital Simulation and Thread Synchronization</h3>
+
+                <p><strong>Course:</strong> CMSC 421 - Operating Systems</p>
+                <p><strong>Date:</strong> November 2026</p>
+                <p><strong>Technologies:</strong> C, POSIX Threads, Linux</p>
+
+                <p>
+                    Developed a multithreaded hospital simulation
+                    that coordinates patient triage and treatment
+                    while managing shared resources.
+                </p>
+
+                <p>
+                    <strong>My Role:</strong> Implemented thread
+                    coordination, patient management and mailbox
+                    communication.
+                </p>
+
+                <p>
+                    <strong>Design:</strong> Patient information is
+                    handled by cooperating threads that coordinate
+                    triage and treatment.
+                </p>
+
+                <p>
+                    <strong>Result:</strong> Passed all nine tests
+                    in the provided Part 1 kernel mailbox checker.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Technical Skills</h2>
+
+            <div class="skills">
+                <span>C</span>
+                <span>C++</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>Linux</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>Data Structures</span>
+                <span>Operating Systems</span>
+                <span>Object-Oriented Programming</span>
+                <span>Multithreading</span>
+            </div>
+        </section>
+
+        <section id="resume">
+            <h2>Resume</h2>
+
+            <h3>Education</h3>
+            <p>
+                <strong>University of Maryland, Baltimore County</strong><br>
+                Bachelor of Science in Computer Science<br>
+                Expected Graduation: May 2028<br>
+                GPA: 3.35/4.00
+            </p>
+
+            <h3>Teaching Assistant</h3>
+            <p>UMBC Mathematics Department | August 2025 - Present</p>
+            <ul>
+                <li>Support 80 students in Applied Calculus.</li>
+                <li>Conduct office hours and review sessions.</li>
+                <li>Assist with grading and instructional materials.</li>
+            </ul>
+
+            <h3>Academic Peer Advocate</h3>
+            <p>UMBC Academic Success Center | September 2025 - Present</p>
+            <ul>
+                <li>Mentor five students each week.</li>
+                <li>Provide academic guidance and campus resources.</li>
+            </ul>
+
+            <h3>Founder and President - Indian Student Association</h3>
+            <p>UMBC | Fall 2025 - Present</p>
+            <ul>
+                <li>Lead a student organization with 50 members.</li>
+                <li>Organized two major events with approximately
+                    200 attendees each.</li>
+                <li>Coordinate event planning, budgeting and volunteers.</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                Email:
+                <a href="mailto:tj33697@umbc.edu">tj33697@umbc.edu</a>
+            </p>
+
+            <a class="button"
+               href="https://github.com/bk-reddy"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            <a class="button"
+               href="https://www.linkedin.com/in/kancharla-bansith-reddy/"
+               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kancharla Bansith Reddy</p>
+    </footer>
+
+</body>
+</html>
