@@ -11,6 +11,10 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+        }
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -83,6 +87,14 @@
             margin: 20px 0;
         }
 
+        .project img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #dce3eb;
+            margin: 15px 0;
+        }
+
         .skills {
             display: flex;
             flex-wrap: wrap;
@@ -105,6 +117,10 @@
             text-decoration: none;
         }
 
+        .button:hover {
+            background: #365675;
+        }
+
         a {
             color: #205a94;
             overflow-wrap: anywhere;
@@ -125,7 +141,10 @@
         <h1>Kancharla Bansith Reddy</h1>
         <p>Computer Science Student</p>
         <p>University of Maryland, Baltimore County</p>
-        <p>Software Engineering | Software Development | Operating Systems</p>
+        <p>
+            Software Engineering | Software Development |
+            Operating Systems
+        </p>
         <p>Seeking Summer 2027 Internship Opportunities</p>
     </header>
 
@@ -150,23 +169,26 @@
             </p>
 
             <p>
-                Through my coursework, I have gained experience
-                with programming, debugging, data structures and
-                Linux. I enjoy understanding how software works
-                and applying what I learn to practical projects.
+                Through my coursework and personal projects,
+                I have gained experience with programming,
+                debugging, data structures, databases and Linux.
+                I enjoy understanding how software works and
+                applying what I learn to practical problems.
             </p>
 
             <p>
-                Outside of academics, I work as a Teaching Assistant
-                and Academic Peer Advocate at UMBC. I am also the
-                Founder and President of the Indian Student
-                Association.
+                Outside of academics, I work as a Teaching
+                Assistant and Academic Peer Advocate at UMBC.
+                I am also the Founder and President of the
+                Indian Student Association, where I organize
+                events and help build a welcoming campus community.
             </p>
 
             <p>
-                I am currently looking for a Summer 2027 internship
-                where I can apply my technical knowledge and gain
-                industry experience.
+                I am currently seeking a Summer 2027 internship
+                in software engineering or software development
+                where I can apply my technical knowledge,
+                gain industry experience and learn from others.
             </p>
         </section>
 
@@ -174,60 +196,124 @@
             <h2>Featured Projects</h2>
 
             <div class="project">
-                <h3>Linux Kernel Module - Rock, Paper, Scissors</h3>
+                <h3>Flight Price Tracker</h3>
 
-                <p><strong>Course:</strong> CMSC 421 - Operating Systems</p>
+                <p><strong>Type:</strong> Personal Project</p>
+
                 <p><strong>Date:</strong> December 2026</p>
-                <p><strong>Technologies:</strong> C, Linux, Make, QEMU</p>
 
                 <p>
-                    Developed a Linux kernel module that allows users
-                    to play rock, paper, scissors through a character
-                    device.
+                    <strong>Technologies:</strong>
+                    Python, Streamlit, Pandas, SQLite
                 </p>
 
                 <p>
-                    <strong>My Role:</strong> Implemented the game
-                    logic, handled user input and tested valid and
-                    invalid commands.
+                    Developed a web application that allows users
+                    to manually record, track and compare flight
+                    prices across different airlines and travel dates.
+                </p>
+
+                <h4>Features</h4>
+
+                <ul>
+                    <li>Add and save flight records.</li>
+                    <li>Filter flights by route, date and airline.</li>
+                    <li>Identify the cheapest recorded flight.</li>
+                    <li>
+                        Calculate minimum, maximum and average prices.
+                    </li>
+                    <li>Display airline price comparison charts.</li>
+                    <li>Track price history.</li>
+                    <li>Download flight records as CSV files.</li>
+                    <li>Delete saved flight records.</li>
+                </ul>
+
+                <p>
+                    <strong>My Role:</strong> Developed the
+                    application, designed the database,
+                    implemented filtering and comparison features,
+                    and tested the application using sample records.
                 </p>
 
                 <p>
-                    <strong>Design:</strong> User input enters through
-                    the device interface, the kernel module processes
-                    the move, and the game result is returned to the user.
+                    <strong>Limitations:</strong> Flight prices
+                    are entered manually rather than retrieved
+                    from a live flight API.
                 </p>
+
+                <h4>Application Screenshot</h4>
+
+                <img
+                    src="https://raw.githubusercontent.com/bk-reddy/Flight-Price-Tracker/main/screenshot.png"
+                    alt="Flight Price Tracker application dashboard"
+                    loading="lazy">
+
+                <a class="button"
+                   href="https://github.com/bk-reddy/Flight-Price-Tracker"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
             </div>
 
             <div class="project">
-                <h3>Hospital Simulation and Thread Synchronization</h3>
+                <h3>UMBC Campus Navigation System</h3>
 
-                <p><strong>Course:</strong> CMSC 421 - Operating Systems</p>
-                <p><strong>Date:</strong> November 2026</p>
-                <p><strong>Technologies:</strong> C, POSIX Threads, Linux</p>
+                <p><strong>Type:</strong> Personal Project</p>
+
+                <p><strong>Date:</strong> December 2026</p>
 
                 <p>
-                    Developed a multithreaded hospital simulation
-                    that coordinates patient triage and treatment
-                    while managing shared resources.
+                    <strong>Technologies:</strong>
+                    Python, Streamlit, NetworkX, Matplotlib
                 </p>
 
                 <p>
-                    <strong>My Role:</strong> Implemented thread
-                    coordination, patient management and mailbox
-                    communication.
+                    Developed a campus navigation simulator that
+                    demonstrates how Dijkstra's algorithm can
+                    calculate the shortest route between campus
+                    buildings using a weighted graph.
+                </p>
+
+                <h4>Features</h4>
+
+                <ul>
+                    <li>Select from 13 UMBC campus buildings.</li>
+                    <li>Calculate the shortest route.</li>
+                    <li>Calculate model walking distances.</li>
+                    <li>Estimate walking time.</li>
+                    <li>Adjust walking speed.</li>
+                    <li>Display step-by-step route details.</li>
+                    <li>Visualize routes on a campus graph.</li>
+                </ul>
+
+                <p>
+                    <strong>My Role:</strong> Created the weighted
+                    campus graph, integrated Dijkstra's algorithm
+                    using NetworkX and developed the interactive
+                    user interface and route visualization.
                 </p>
 
                 <p>
-                    <strong>Design:</strong> Patient information is
-                    handled by cooperating threads that coordinate
-                    triage and treatment.
+                    <strong>Limitations:</strong> The application
+                    uses a simplified campus model with illustrative
+                    distances and connections. It does not provide
+                    verified walking directions.
                 </p>
 
-                <p>
-                    <strong>Result:</strong> Passed all nine tests
-                    in the provided Part 1 kernel mailbox checker.
-                </p>
+                <h4>Application Screenshot</h4>
+
+                <img
+                    src="https://raw.githubusercontent.com/bk-reddy/Campus-Navigation-System/main/screenshot.png"
+                    alt="UMBC Campus Navigation System route diagram"
+                    loading="lazy">
+
+                <a class="button"
+                   href="https://github.com/bk-reddy/Campus-Navigation-System"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project on GitHub
+                </a>
             </div>
         </section>
 
@@ -239,13 +325,31 @@
                 <span>C++</span>
                 <span>Python</span>
                 <span>Java</span>
+                <span>HTML</span>
+                <span>CSS</span>
                 <span>Linux</span>
                 <span>Git</span>
                 <span>GitHub</span>
+                <span>SQLite</span>
+                <span>Streamlit</span>
+                <span>Pandas</span>
+                <span>NetworkX</span>
+                <span>Matplotlib</span>
                 <span>Data Structures</span>
                 <span>Operating Systems</span>
                 <span>Object-Oriented Programming</span>
                 <span>Multithreading</span>
+            </div>
+
+            <h3>Professional Skills</h3>
+
+            <div class="skills">
+                <span>Leadership</span>
+                <span>Communication</span>
+                <span>Mentoring</span>
+                <span>Team Management</span>
+                <span>Event Planning</span>
+                <span>Time Management</span>
             </div>
         </section>
 
@@ -253,59 +357,154 @@
             <h2>Resume</h2>
 
             <h3>Education</h3>
+
             <p>
-                <strong>University of Maryland, Baltimore County</strong><br>
-                Bachelor of Science in Computer Science<br>
-                Expected Graduation: May 2028<br>
+                <strong>
+                    University of Maryland, Baltimore County
+                </strong>
+                <br>
+                Bachelor of Science in Computer Science
+                <br>
+                Expected Graduation: May 2028
+                <br>
                 GPA: 3.35/4.00
             </p>
 
-            <h3>Teaching Assistant</h3>
-            <p>UMBC Mathematics Department | August 2025 - Present</p>
+            <p>
+                <strong>Relevant Coursework:</strong>
+                Operating Systems, Computer Organization,
+                Data Structures, Object-Oriented Programming,
+                Linear Algebra and Applied Statistics.
+            </p>
+
+            <h3>Professional Experience</h3>
+
+            <h4>Teaching Assistant</h4>
+
+            <p>
+                UMBC Mathematics Department
+                <br>
+                August 2025 - Present
+            </p>
+
             <ul>
-                <li>Support 80 students in Applied Calculus.</li>
-                <li>Conduct office hours and review sessions.</li>
-                <li>Assist with grading and instructional materials.</li>
+                <li>
+                    Support 80 students in MATH 155:
+                    Applied Calculus.
+                </li>
+
+                <li>
+                    Conduct office hours, review sessions
+                    and individual tutoring.
+                </li>
+
+                <li>
+                    Assist with grading, exam proctoring
+                    and instructional materials.
+                </li>
             </ul>
 
-            <h3>Academic Peer Advocate</h3>
-            <p>UMBC Academic Success Center | September 2025 - Present</p>
+            <h4>Academic Peer Advocate</h4>
+
+            <p>
+                UMBC Academic Success Center
+                <br>
+                September 2025 - Present
+            </p>
+
             <ul>
                 <li>Mentor five students each week.</li>
-                <li>Provide academic guidance and campus resources.</li>
+
+                <li>
+                    Provide academic guidance and connect
+                    students with campus resources.
+                </li>
+
+                <li>
+                    Help students develop effective study
+                    habits and time management strategies.
+                </li>
             </ul>
 
-            <h3>Founder and President - Indian Student Association</h3>
-            <p>UMBC | Fall 2025 - Present</p>
+            <h3>Leadership and Activities</h3>
+
+            <h4>Founder and President - Indian Student Association</h4>
+
+            <p>
+                University of Maryland, Baltimore County
+                <br>
+                Fall 2025 - Present
+            </p>
+
             <ul>
-                <li>Lead a student organization with 50 members.</li>
-                <li>Organized two major events with approximately
-                    200 attendees each.</li>
-                <li>Coordinate event planning, budgeting and volunteers.</li>
+                <li>
+                    Lead a student organization with
+                    approximately 50 members.
+                </li>
+
+                <li>
+                    Organized two major cultural events
+                    with approximately 200 attendees each.
+                </li>
+
+                <li>
+                    Coordinate event planning, budgeting,
+                    volunteers and campus partnerships.
+                </li>
             </ul>
+
+            <h4>National Residence Hall Honorary (NRHH)</h4>
+
+            <p>Member | Spring 2026 - Present</p>
+
+            <h4>Behavioral Ambassadors for Restorative Communities</h4>
+
+            <p>Member | Fall 2025 - Fall 2026</p>
+
         </section>
 
         <section id="contact">
             <h2>Contact</h2>
 
             <p>
-                Email:
-                <a href="mailto:tj33697@umbc.edu">tj33697@umbc.edu</a>
+                I am interested in software engineering and
+                software development internship opportunities.
+                Feel free to connect with me through email,
+                LinkedIn or GitHub.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:tj33697@umbc.edu">
+                    tj33697@umbc.edu
+                </a>
             </p>
 
             <a class="button"
                href="https://github.com/bk-reddy"
-               target="_blank" rel="noopener noreferrer">GitHub</a>
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub
+            </a>
 
             <a class="button"
                href="https://www.linkedin.com/in/kancharla-bansith-reddy/"
-               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+               target="_blank"
+               rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a class="button"
+               href="mailto:tj33697@umbc.edu">
+                Email Me
+            </a>
         </section>
 
     </main>
 
     <footer>
         <p>&copy; 2026 Kancharla Bansith Reddy</p>
+        <p>Computer Science Student at UMBC</p>
     </footer>
 
 </body>
